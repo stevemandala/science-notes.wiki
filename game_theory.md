@@ -1,8 +1,12 @@
 
 # Basics
+## Model
 * Normal form games
-* Pure & mixed strategy Nash equilibria
 
+## Optimality and Nash equilibrium 
+* Pure & mixed strategy Nash equilibria
+* Theorem: Finite game => Mixed NE exists
+* Schilling Points
 * Iterated removal of strictly dominated strategies
 * Minimax theorem
 
@@ -13,7 +17,7 @@
 
 ## Imperfect information in extensive form games
 * Behaviorial vs mixed strategies
-* Sequential qquilibrium
+* Sequential equilibrium
 * Perfect Bayesian equilibrium
 * Players best respond to their beliefs
 
@@ -33,14 +37,24 @@
 ##  Nash equilibria in infinitely repeated games
 * Famous strategy: Tit-for-tat, grim trigger
 * Folk Theorem
-  * NE payoffs => enforcable
+  * NE payoffs => Enforcable
   * Feasibility + Enforcability => NE
+* Stage game NE => Repeated game NE
 
 ## Discounted repeated games
 * Folk Theorem
   * AKA Grim Trigger on NE
 
 # Bayesian Games
+Def 1: 
+Def 2: Epistemic Types
+
+Types of expected utility
+`ex-ante`
+`interim`
+`ex-post`
+Bayesian equilibrium
+
 
 # Miscellaneous
 
@@ -50,4 +64,10 @@
 
 ## Dump
 * ELO Game ranking
-* Signalling and auctions
+* Signalling: X signals Y if X is more likely given Y
+  * Bidding wars
+* Auctions
+  * Vickrey Auction
+
+# Resources
+* Coursera's Game Theory: 
