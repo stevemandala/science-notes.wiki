@@ -16,6 +16,14 @@ Mutual information
 Conditional independence
 Neural nets + logistic thresholds = Naive Bayes
 
+Conceptspace
+Carve reality thru boundaries around high prob densities
+
+Words ~ Mental paintbrush handles
+Speaker deixis
+Namespace collisions  ~ Map compression
+(P or not P) with implicit variables
+
 # Misc
 Reporting bias
 Simpsons paradox
