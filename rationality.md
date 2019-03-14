@@ -24,6 +24,18 @@ Speaker deixis
 Namespace collisions  ~ Map compression
 (P or not P) with implicit variables
 
+Definitions as property macros
+Words as map-labels, not territory-mutators
+Logical truths don't adapt to reality
+
+[outline]
+The Parable of the Dagger
+The Parable of Hemlock
+Words as hidden inference
+Extensions and Intentions
+Similarity Clusters
+Typicality and Asymetrical Similarity
+
 # Misc
 Reporting bias
 Simpsons paradox
