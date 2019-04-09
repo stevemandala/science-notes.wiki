@@ -18,4 +18,6 @@ Alt def: Probability distribution over paths
 
 Examples
 Simple random walks
+
 Markov Chains
+Transition matrix
