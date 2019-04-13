@@ -21,3 +21,5 @@ Simple random walks
 
 Markov Chains
 Transition matrix
+
+Martingales
