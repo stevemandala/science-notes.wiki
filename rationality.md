@@ -41,3 +41,5 @@ Reporting bias
 Simpsons paradox
 Information aversion
 * http://johncarlosbaez.wordpress.com/2014/08/22/information-aversion/
+
+No Free Lunch Theorem
