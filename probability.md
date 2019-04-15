@@ -7,6 +7,11 @@ Bernoulli
 Normal and Log-Normal
 Poisson
 
+# Properties of distributions
+Fat-tailed
+Kurosis
+Skew
+
 [Thm] Change of Variables
 
 Moment generating function
@@ -23,3 +28,6 @@ Markov Chains
 Transition matrix
 
 Martingales
+
+Chi-squared r.v.
+T-distribution
