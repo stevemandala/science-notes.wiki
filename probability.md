@@ -31,3 +31,28 @@ Martingales
 
 Chi-squared r.v.
 T-distribution
+
+# Time series
+Strictly stationary
+Covariance stationary
+Auto-correlation function
+Wold Representation Theorem
+Lag Operator
+Impulse Response function
+Invertable
+ARMA Model
+Order-p Auto-regression Model
+Stationarity conditions
+Yule-Walker Equations
+Moving Average Model
+
+Non-Stationary
+Diferencing Operators
+Linear Trent Reversion Model
+Stochastic Trend
+Pure Integrated Process
+ARIMA Model
+
+Model Selectoin
+Akaike Information Criterion
+Bayes Information Criterion
