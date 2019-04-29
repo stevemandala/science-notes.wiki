@@ -56,3 +56,6 @@ ARIMA Model
 Model Selectoin
 Akaike Information Criterion
 Bayes Information Criterion
+
+Tests for Stationarity
+Dickey-Fuller Test
