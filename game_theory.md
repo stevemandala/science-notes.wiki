@@ -55,6 +55,11 @@ Types of expected utility
 `ex-post`
 Bayesian equilibrium
 
+# Coalitional Games
+Superadditive game
+Axioms: Symmetry, Dummy player, Additive
+Shapley Value
+
 
 # Miscellaneous
 

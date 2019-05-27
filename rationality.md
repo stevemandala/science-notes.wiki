@@ -36,6 +36,11 @@ Extensions and Intentions
 Similarity Clusters
 Typicality and Asymetrical Similarity
 
+# Bayesian Reasoning
+Venn diagrams and conditioning
+Rational inference <-> Causal reasoning
+
+
 # Misc
 Reporting bias
 Simpsons paradox
