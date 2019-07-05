@@ -18,9 +18,23 @@ Kernel vs User-mode Threading:
 Event-based programming as an alternative to threads
 Non-blocking?
 
-Locks as atomic shared resource protection
-Semaphore as a generalized lock
-Monitor as a dependency lock 
 
 Event base vs Threat manager?
 
+Synchronization
+Atomic Operations
+Loads and Stores
+Locks
+Busy-waiting
+Atomic instruction sequences
+Priority inversion
+
+
+Locks as atomic shared resource protection
+Semaphore as a generalized lock
+Mutex (Binary Semaphore)
+Scheduling constraints (e.g. dependencies)
+Monitor as a dependency lock 
+Use: Producers-Consumers
+
+Conditional variable

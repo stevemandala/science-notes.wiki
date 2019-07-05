@@ -23,3 +23,9 @@ RankNet
 Sparse features
 Bigram analysis for personalization
 
+Calibration curves
+Translating scores to precision
+
+# Reinforcement Learning
+
+Markov Decision Process
