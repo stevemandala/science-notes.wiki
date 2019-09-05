@@ -6,6 +6,9 @@
 
 # Configuration Evaluation
 ## Hyperband
+Algorithm:
+Inner loop -> Successive Halving with fixed candidate set size n
+Outer loop -> Shrinking candidate set size 
 ## ASHA
 
 
