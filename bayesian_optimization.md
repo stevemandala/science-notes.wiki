@@ -1,11 +1,13 @@
-# Acquisition functions
-
+# Configuration Selection
 ## Expected Improvement
 
 ## Entropy Search
 
 
-# Hyperband
+# Configuration Evaluation
+## Hyperband
+## ASHA
+
 
 ## References
 Hyperband: https://arxiv.org/abs/1603.06560
