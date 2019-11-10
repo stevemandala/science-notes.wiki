@@ -19,6 +19,11 @@ Ranking
 Point-wise vs Pair-wise vs List-wise
 RankNet
 
+Bias-Variance Tradeoff
+Treat trained models as samples
+Bias: How far expected model is from ideal
+Variance: How far models are from each other
+
 # Recommendation Systems
 Sparse features
 Bigram analysis for personalization

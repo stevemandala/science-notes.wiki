@@ -27,3 +27,5 @@ Brownian bridge
 Covariance matrix: Positive semidefinite (?)
 
 
+Units, Treatments, Outcomes
+Randomized trials as probability distributions over treatments
