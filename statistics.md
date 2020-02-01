@@ -1,12 +1,28 @@
+# Basics
+
+## Hypothesis Testing
+Sampling
+Random, stratified, and cluster
+
+Test statistics
+p-values
+Type I vs Type II error tradeoffs
+1-sided vs 2-sided hypothesis tests
+
+Analysis techniques
+Randomization/simulation
+
 Ordinary Least Squares (OLS)
 Gauss-Markov assumptions and theorem
 
+Estimator Properties
+1) Unbiased
+2) Consistent
+
 Unbiased Estimators
+Def: Expected value = population parameter[?]
 Generalized Least Squares (GLS)
 Multivariate normal r.v.
-
-Maximum-Likehood Estimation
-
 
 Confidence Interval
 Order statistics
@@ -32,3 +48,50 @@ Randomized trials as probability distributions over treatments
 
 Bayesian vs frequentist methods
 Ref: https://ocw.mit.edu/courses/mathematics/18-05-introduction-to-probability-and-statistics-spring-2014/readings/MIT18_05S14_Reading20.pdf
+
+
+## Shrinkage/Regularization
+Why: Introduce bias to reduce variance
+Ridge
+Lasso
+
+
+# Regression
+
+## Linear regression
+Formulation: y_i = X_i * B_i + epsilon
+
+OLS
+If homescedastic + independent, normally distributed errors, then OLS = MLE
+
+## Maximum Likelihood Estimation
+Special case of MAP with uniform prior
+Likelihood => max theta over P(parameter | data)
+
+Why MLE > LR?
+ * MLE is more prone to overfitting
+
+Asymtotically unbiased: E(p_hat) -> p as n->inf
+Asymtotically minimal variance: Minimal var among all unbiased estimators
+
+PDFs -> Likelihood functions
+
+MLE
+Assumes homoscedastic in covariates
+
+
+## Bayesian linear regression
+Subsumes MLE, Ridge regression
+Why BLR > MLE, etc
+* Able to quantify uncertainty
+* Thus, can optimize loss function
+
+MLE and Optimization
+MLE model -> optimization loss function
+
+Ridge regression
+Intuition: Bayes prior s.t. B_hat is close to 0
+
+Convolution of 2 Gaussians = Gaussian
+
+Prediction = Integral[P(predict| model, covar) * P(model| data)]

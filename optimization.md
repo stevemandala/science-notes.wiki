@@ -1,5 +1,9 @@
 # Markov Decision Process
 
+
+# Quadratic optimization
+OLS + KKT conditions = Closed form OLS formula
+
 # Nonlinear Optimization
 * Geometric viewpoint of constrained optimization
   * Convex sets, cones, projections
