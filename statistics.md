@@ -66,6 +66,7 @@ If homescedastic + independent, normally distributed errors, then OLS = MLE
 
 ## Maximum Likelihood Estimation
 Idea: Choose parameter \theta s.t. joint probability of observed data is maximized
+
 Special case of MAP with uniform prior
 Likelihood => max theta over P(parameter | data)
 
