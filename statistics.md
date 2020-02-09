@@ -1,6 +1,4 @@
-# Basics
-
-## Hypothesis Testing
+# Hypothesis Testing
 Sampling
 Random, stratified, and cluster
 
@@ -32,8 +30,8 @@ Stationarity
 Protip: Alway estimate with errors
 
 Covariance vs Correlation
-Corellation: Index of linearity, unit free
-Covariance: Not unit free
+* Corellation: Index of linearity, unit free
+* Covariance: Not unit free
 
 Exponential smoothing
 
