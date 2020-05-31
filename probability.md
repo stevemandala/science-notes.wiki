@@ -1,3 +1,15 @@
+# Random Variables
+Discrete R.V.s
+* Bernoulli/Indicator
+* Binomial
+* Geometric
+
+Geometric
+* Memoryless
+
+# Expectations
+Law of the unconscious statistician 
+
 # Basics
 Law of Large Numbers (Weak & Strong)
 Central Limit Theorem

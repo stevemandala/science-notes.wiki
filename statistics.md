@@ -66,13 +66,20 @@ If homescedastic + independent, normally distributed errors, then OLS = MLE
 Idea: Choose parameter \theta s.t. joint probability of observed data is maximized  
 Special case of MAP with uniform prior  
 Likelihood => max theta over P(parameter | data)  
-Equiv: Minimizing uncertainty (entropy) given data  
+Equiv: Minimizing uncertainty (entropy) given data 
+Equiv: Minimizing the KL divergence
 
 Why MLE > LR?
  * MLE is more prone to overfitting
 
+Properties
 Asymtotically unbiased: E(p_hat) -> p as n->inf
 Asymtotically minimal variance: Minimal var among all unbiased estimators
+Under smoothness + identifiability => consistency (i.e. convergence to true param)
+Asymptotically normal: Diff from true param is N(0, I^-1)
+Statistical efficient
+
+Bias/Variance
 
 PDFs -> Likelihood functions
 
@@ -95,3 +102,7 @@ Intuition: Bayes prior s.t. B_hat is close to 0
 Convolution of 2 Gaussians = Gaussian
 
 Prediction = Integral[P(predict| model, covar) * P(model| data)]
+
+# Misc
+How randn works
+Take uniform dist, inverts it w.r.t cdf of normal
